@@ -8,3 +8,7 @@ Trang giới thiệu khoá HSK1 dành cho người mới bắt đầu.
 - Liên hệ Zalo / SĐT: 0961 753 888
 
 `index.html` là một file độc lập (logo đã nhúng sẵn), mở trực tiếp bằng trình duyệt hoặc bật GitHub Pages để có đường link.
+
+## Web học HSK QingChun (thư mục `qingchun/`)
+
+`qingchun/index.html` là web học tiếng Trung QingChun HSK (HSK 1–6, chuẩn 3.0): từ vựng, ngữ pháp, video bài giảng, podcast, luyện viết, thi thử, trò chơi Bắn đèn lồng và Giải cứu panda. Khi bật GitHub Pages, web nằm ở đường dẫn `/qingchun/`.
