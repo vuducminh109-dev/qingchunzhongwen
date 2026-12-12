@@ -659,7 +659,7 @@ code{background:var(--soft);padding:1px 6px;border-radius:6px;font-size:14px}
 <!-- BẢNG GIÁ -->
 <style>
 .plans{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:24px}
-.plan{display:flex;flex-direction:column}.plan .price{font-size:clamp(24px,2.4vw,30px);font-weight:700;white-space:nowrap;margin:8px 0 2px}.plan ul{padding-left:18px;margin:14px 0 20px;flex:1}.plan li{margin:6px 0}
+.plan{display:flex;flex-direction:column}.plan .price{font-size:clamp(22px,2vw,28px);font-weight:700;line-height:1.2;margin:8px 0 2px;overflow-wrap:anywhere}.plan ul{padding-left:18px;margin:14px 0 20px;flex:1}.plan li{margin:6px 0}
 .plan.hot{border:2px solid var(--acc);position:relative}.plan.hot .badge{position:absolute;top:-13px;left:20px;background:var(--acc);color:#fff;font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px}
 .sign{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:center}
 @media(max-width:1000px){.plans{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.plans,.sign{grid-template-columns:minmax(0,1fr)}}
@@ -669,9 +669,9 @@ code{background:var(--soft);padding:1px 6px;border-radius:6px;font-size:14px}
     <h1>Chọn gói phù hợp với bạn</h1><p class="mut">Mức giá thử nghiệm, có thể điều chỉnh khi ra mắt chính thức.</p>
     <div class="plans">
       <div class="card plan"><b>Free</b><div class="price">0₫</div><div class="mut small">Mãi mãi</div><ul><li>Từ vựng cơ bản</li><li>Một số bài ngữ pháp</li><li>Bài kiểm tra giới hạn</li><li>Một số video miễn phí</li></ul><a class="btn ghost" href="#dashboard">Học ngay</a></div>
-      <div class="card plan hot"><span class="badge">Đề xuất</span><b>Pro</b><div class="price">99.000–149.000₫</div><div class="mut small">mỗi tháng</div><ul><li>Toàn bộ từ vựng và ngữ pháp</li><li>Video bài giảng đầy đủ</li><li>Luyện nghe và phát âm</li><li>Ôn tập thông minh</li><li>Hạn mức AI hàng tháng</li></ul><button class="btn red pick" data-p="Pro">Chọn Pro</button></div>
-      <div class="card plan"><b>Premium</b><div class="price">199.000–299.000₫</div><div class="mut small">mỗi tháng</div><ul><li>Toàn bộ tính năng Pro</li><li>AI Speaking</li><li>AI Writing</li><li>Phân tích năng lực cá nhân</li><li>Thi thử và báo cáo chi tiết</li></ul><button class="btn pick" data-p="Premium">Chọn Premium</button></div>
-      <div class="card plan"><b>Khoá học riêng</b><div class="price">499K–2M₫</div><div class="mut small">tuỳ cấp độ và thời lượng</div><ul><li>Khoá HSK 1–6</li><li>Khoá giao tiếp</li><li>Luyện thi chuyên sâu</li><li>Có giáo viên hướng dẫn</li></ul><button class="btn ghost pick" data-p="Khoá học riêng">Đăng ký tư vấn</button></div>
+      <div class="card plan hot"><span class="badge">Đề xuất</span><b>Pro</b><div class="price">99.000–<wbr>149.000₫</div><div class="mut small">mỗi tháng</div><ul><li>Toàn bộ từ vựng và ngữ pháp</li><li>Video bài giảng đầy đủ</li><li>Luyện nghe và phát âm</li><li>Ôn tập thông minh</li><li>Hạn mức AI hàng tháng</li></ul><button class="btn red pick" data-p="Pro">Chọn Pro</button></div>
+      <div class="card plan"><b>Premium</b><div class="price">199.000–<wbr>299.000₫</div><div class="mut small">mỗi tháng</div><ul><li>Toàn bộ tính năng Pro</li><li>AI Speaking</li><li>AI Writing</li><li>Phân tích năng lực cá nhân</li><li>Thi thử và báo cáo chi tiết</li></ul><button class="btn pick" data-p="Premium">Chọn Premium</button></div>
+      <div class="card plan"><b>Khoá học riêng</b><div class="price">499K–<wbr>2M₫</div><div class="mut small">tuỳ cấp độ và thời lượng</div><ul><li>Khoá HSK 1–6</li><li>Khoá giao tiếp</li><li>Luyện thi chuyên sâu</li><li>Có giáo viên hướng dẫn</li></ul><button class="btn ghost pick" data-p="Khoá học riêng">Đăng ký tư vấn</button></div>
     </div>
   </div></div>
   <div class="band" style="background:var(--soft)"><div class="wrap sign">
