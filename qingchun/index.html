@@ -110,7 +110,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
   </div></div>
 
   <div class="band" style="background:var(--soft)"><div class="wrap">
-    <h2>10 phân hệ học tập</h2>
+    <h2>11 phân hệ học tập</h2>
     <div class="mods" style="margin-top:20px">
       <a class="card mod" href="#vocab"><span class="ic">词</span><div><b>Từ vựng</b><p class="mut small">Chữ Hán, pinyin, nghĩa Việt – Anh, audio, ví dụ, lọc theo cấp.</p></div></a>
       <a class="card mod" href="#grammar"><span class="ic">语</span><div><b>Ngữ pháp</b><p class="mut small">Mỗi cấu trúc một trang: công thức, so sánh, lỗi người Việt hay mắc.</p></div></a>
@@ -119,6 +119,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
       <a class="card mod" href="#podcast"><span class="ic">播</span><div><b>Luyện nghe & Podcast</b><p class="mut small">Podcast theo cấp độ, transcript có pinyin và bản dịch, bấm từ để tra.</p></div></a>
       <a class="card mod" href="#writing"><span class="ic">写</span><div><b>Luyện viết HSK</b><p class="mut small">Viết theo đề HSK, AI chấm trên thang 100 điểm và sửa từng lỗi.</p></div></a>
       <a class="card mod" href="#exam"><span class="ic">考</span><div><b>Thi thử HSK</b><p class="mut small">Đếm ngược thời gian, chấm điểm và phân tích theo kỹ năng.</p></div></a>
+      <a class="card mod" href="#books"><span class="ic">书</span><div><b>Sách HSK 3.0</b><p class="mut small">Giáo trình tương tác HSK 1 và HSK 4, đọc và luyện ngay trên web.</p></div></a>
       <a class="card mod" href="#game"><span class="ic">戏</span><div><b>Trò chơi bắn đèn lồng</b><p class="mut small">Bắn đúng chữ Hán để vượt ải, dùng cả từ giáo viên tự thêm.</p></div></a>
       <a class="card mod" href="#panda"><span class="ic">熊</span><div><b>Giải cứu panda</b><p class="mut small">Chọn đúng nghĩa của từ để đưa chú gấu trúc qua Tây Hồ, Hàng Châu về nhà.</p></div></a>
       <a class="card mod" href="#tutor"><span class="ic">师</span><div><b>Gia sư AI</b><p class="mut small">Giải thích từ, sửa câu, hội thoại – đúng trình độ HSK của bạn.</p></div></a>
@@ -163,6 +164,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
   <a href="#dashboard" data-n="dashboard"><span class="k">首</span>Dashboard</a>
   <a href="#vocab" data-n="vocab"><span class="k">词</span>Từ vựng</a>
   <a href="#grammar" data-n="grammar"><span class="k">语</span>Ngữ pháp</a>
+  <a href="#books" data-n="books"><span class="k">书</span>Sách HSK 3.0</a>
   <a href="#video" data-n="video"><span class="k">视</span>Video bài giảng</a>
   <a href="#podcast" data-n="podcast"><span class="k">播</span>Podcast</a>
   <a href="#pronounce" data-n="pronounce"><span class="k">音</span>Phát âm & Nghe</a>
@@ -457,6 +459,31 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
         <div class="pdtools"><button id="pdSay">🔊 Nghe</button><button id="pdHint">Gợi ý pinyin (−30 điểm)</button><button id="pdQuit">Thoát</button></div></div>
     </div>
     <div class="pdopts" id="pdOpts"></div>
+  </div>
+</section>
+
+<!-- SÁCH HSK 3.0 -->
+<style>
+.bkgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:18px;margin-top:16px}
+.bk{display:grid;gap:10px;text-align:left;background:none;border:0;padding:0;color:inherit;cursor:pointer}
+.bk:disabled{cursor:default;opacity:.55}
+.bkc{position:relative;aspect-ratio:3/4;border-radius:6px 14px 14px 6px;padding:18px 16px;color:#fff;overflow:hidden;box-shadow:0 10px 24px rgba(20,24,44,.18),inset 6px 0 0 rgba(0,0,0,.18);transition:transform .18s}
+.bk:not(:disabled):hover .bkc{transform:translateY(-4px) rotate(-1deg)}
+.bkc small{display:block;font-size:12px;letter-spacing:.08em;opacity:.85;font-weight:700}
+.bkc b{display:block;font:800 46px/1 system-ui,sans-serif;margin-top:8px}
+.bkc i{position:absolute;right:-6px;bottom:-14px;font:700 120px/1 var(--hz);font-style:normal;opacity:.18}
+.bkc em{position:absolute;left:16px;bottom:16px;font-style:normal;font-size:13px;font-weight:600;background:rgba(255,255,255,.2);border-radius:99px;padding:3px 10px}
+.bk h3{margin:0;font-size:16px}.bk p{margin:0;font-size:13px;color:var(--mut)}
+.bkbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:12px}
+.bkbar .btn{min-height:44px}
+.bkfr{width:100%;height:calc(100vh - 170px);min-height:560px;border:1px solid var(--line);border-radius:14px;background:#fff}
+</style>
+<section class="pane" data-v="books" hidden>
+  <div class="ph"><div><h1>Sách HSK 3.0</h1><div class="mut">Giáo trình tương tác theo chuẩn HSK 3.0: đọc bài, nghe phát âm, học từ và làm bài tập ngay trên web.</div></div></div>
+  <div id="bkList"><div class="bkgrid" id="bkGrid"></div></div>
+  <div id="bkRead" hidden>
+    <div class="bkbar"><button class="btn ghost" id="bkBack">← Tủ sách</button><b id="bkTitle" style="font-size:18px"></b><span style="flex:1"></span><a class="btn ghost" id="bkOpen" target="_blank" rel="noopener">Mở toàn màn hình ↗</a></div>
+    <iframe class="bkfr" id="bkFr" title="Sách HSK"></iframe>
   </div>
 </section>
 
@@ -2365,13 +2392,13 @@ function speak(t,rate){try{speechSynthesis.cancel();const u=new SpeechSynthesisU
 const spk='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>';
 
 /* ---------- Điều hướng ---------- */
-const APP=['dashboard','vocab','grammar','video','podcast','pronounce','writing','tutor','exam','game','panda','teacher'];
+const APP=['dashboard','vocab','grammar','books','video','podcast','pronounce','writing','tutor','exam','game','panda','teacher'];
 function route(){let v=(location.hash||'#home').slice(1);if(![...APP,'home','pricing'].includes(v))v='home';
   $$('[data-v]').forEach(s=>s.hidden=s.dataset.v!==v);$('#app').hidden=!APP.includes(v);
   $$('.side a').forEach(a=>a.classList.toggle('on',a.dataset.n===v));
   $$('.tnav a').forEach(a=>a.classList.toggle('on',a.dataset.n===v||(a.dataset.n==='app'&&APP.includes(v))));
   if(v!=='video')pausePlayer();if(v!=='game'&&typeof GA!=='undefined'&&GA&&GA.phase==='play')gPause(true);if(v!=='panda'&&typeof PD!=='undefined'&&PD)pdStop();if(v!=='podcast'){const a=$('#pa');if(a)a.pause()}
-  ({dashboard:renderDash,vocab:renderVocab,grammar:renderGrammar,video:renderVideo,podcast:renderPodcast,writing:renderWriting,teacher:renderTeacher,pronounce:renderPron,tutor:renderTutor,exam:renderExamStart,game:renderGame,panda:renderPanda})[v]?.();
+  ({dashboard:renderDash,vocab:renderVocab,grammar:renderGrammar,video:renderVideo,podcast:renderPodcast,writing:renderWriting,teacher:renderTeacher,pronounce:renderPron,tutor:renderTutor,exam:renderExamStart,game:renderGame,panda:renderPanda,books:renderBooks})[v]?.();
   scrollTo(0,0)}
 addEventListener('hashchange',route);
 
@@ -3001,6 +3028,21 @@ function pdLose(){pdSave();const m=[...PD.missed.values()],all=PD.all;
  const keep={round:PD.round,score:0,used:new Set(),missed:new Map()};
  $('#pdAg').onclick=()=>pdStart(all,null,keep);$('#pdBk').onclick=pdStop;
  if($('#pdRv'))$('#pdRv').onclick=()=>{const need=PD.opt;const extra=gShuf(all.filter(w=>!m.some(x=>x.h===w.h))).slice(0,Math.max(0,need+2-m.length));pdStart([...m,...extra],m,keep)}}
+
+/* ---------- Sách HSK 3.0 ---------- */
+const BOOKS=[
+ {id:'hsk1',lv:1,t:'Giáo trình New HSK 1',d:'Giáo trình HSK 1 chuẩn 3.0, học tương tác từng bài.',src:'sach/hsk1/index.html',c:['#e5463b','#a8231b']},
+ {id:'hsk2',lv:2,t:'Giáo trình HSK 2',d:'Sắp ra mắt',c:['#f0962e','#b9600b']},
+ {id:'hsk3',lv:3,t:'Giáo trình HSK 3',d:'Sắp ra mắt',c:['#2fa66a','#16723f']},
+ {id:'hsk4',lv:4,t:'Giáo trình HSK 4 tương tác',d:'20 bài, có phần giới thiệu, từ vựng, ngữ pháp và bài tập.',src:'sach/hsk4/index.html',c:['#2f7fd6','#1b4f99']},
+ {id:'hsk5',lv:5,t:'Giáo trình HSK 5',d:'Sắp ra mắt',c:['#7a4bd1','#4c2a93']},
+ {id:'hsk6',lv:6,t:'Giáo trình HSK 6',d:'Sắp ra mắt',c:['#c2366f','#85194a']}];
+function renderBooks(){if(!$('#bkRead').hidden)return;
+ $('#bkGrid').innerHTML=BOOKS.map(b=>`<button class="bk" data-id="${b.id}" ${b.src?'':'disabled'}><div class="bkc" style="background:linear-gradient(150deg,${b.c[0]},${b.c[1]})"><small>QINGCHUN · HSK 3.0</small><b>HSK ${b.lv}</b><i>书</i><em>${b.src?'Đọc ngay':'Sắp ra mắt'}</em></div><div><h3>${esc(b.t)}</h3><p>${esc(b.d)}</p></div></button>`).join('');
+ $$('#bkGrid .bk').forEach(el=>el.onclick=()=>bkOpen(el.dataset.id))}
+function bkOpen(id){const b=BOOKS.find(x=>x.id===id);if(!b||!b.src)return;$('#bkList').hidden=true;$('#bkRead').hidden=false;$('#bkTitle').textContent=b.t;
+ if($('#bkFr').getAttribute('src')!==b.src)$('#bkFr').src=b.src;$('#bkOpen').href=b.src;scrollTo({top:0})}
+$('#bkBack').onclick=()=>{$('#bkRead').hidden=true;$('#bkList').hidden=false;renderBooks()};
 
 route();
 
