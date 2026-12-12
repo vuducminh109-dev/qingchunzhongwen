@@ -9,6 +9,9 @@ Trang giới thiệu khoá HSK1 dành cho người mới bắt đầu.
 
 `index.html` là một file độc lập (logo đã nhúng sẵn), mở trực tiếp bằng trình duyệt hoặc bật GitHub Pages để có đường link.
 
-## Web học HSK QingChun (thư mục `qingchun/`)
+## Cấu trúc web (qingchunchinese.com)
 
-`qingchun/index.html` là web học tiếng Trung QingChun HSK (HSK 1–6, chuẩn 3.0): từ vựng, ngữ pháp, video bài giảng, podcast, luyện viết, thi thử, trò chơi Bắn đèn lồng và Giải cứu panda. Khi bật GitHub Pages, web nằm ở đường dẫn `/qingchun/`.
+- `index.html` – web học tiếng Trung 青春中文 / QingChun HSK (HSK 1–6, chuẩn 3.0): từ vựng, ngữ pháp, sách HSK 3.0, video, podcast, luyện viết, thi thử, trò chơi. Đây là trang mở ra khi vào qingchunchinese.com.
+- `khoa-hsk1/index.html` – trang giới thiệu khoá HSK1 (3.0), mở từ mục "Khóa HSK1 3.0" trên thanh đầu trang.
+- `sach/` – giáo trình tương tác (HSK 1, HSK 4).
+- `qingchun/` – chỉ chuyển hướng về trang chủ cho các link cũ.
