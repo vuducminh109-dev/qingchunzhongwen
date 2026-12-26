@@ -16,7 +16,7 @@
 <style>
 :root{--sage:#6f9a80;--sage-dark:#3f6b52;--sage-soft:#e8efe6;--cream:#f8f3e9;--paper:#fffdf8;--ink:#2b3a31;--muted:#5f6d63;--line:#e6e0d2}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%}
 body{font:17px/1.6 'Be Vietnam Pro',sans-serif;color:var(--ink);background:var(--cream)}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--sage);outline-offset:3px}
@@ -41,8 +41,12 @@ h1{font-size:clamp(42px,7vw,72px);margin:12px 0}
 .pick b{display:block;margin-top:16px}
 .pick .go{color:var(--sage-dark);font-weight:600;font-size:16px;margin-top:4px;text-decoration:underline;text-underline-offset:4px}
 /* từng khoá */
-.course{background:var(--paper);border-top:1px solid var(--line);padding:56px 0;scroll-margin-top:10px}
-.course:nth-of-type(even){background:var(--cream)}
+/* mỗi lần chỉ hiện một khoá: data-khoa trên <html> là khoá đang mở */
+.course,.back{display:none}
+html[data-khoa] .hero,html[data-khoa] .picks,html[data-khoa] .ask{display:none}
+html[data-khoa=hsk1] #hsk1,html[data-khoa=tre-em] #tre-em,html[data-khoa=hsk2] #hsk2{display:block}
+.back{align-items:center;min-height:44px;margin-bottom:14px;font-weight:600;color:var(--sage-dark);text-underline-offset:4px}.course .back{display:inline-flex}
+.course{padding-top:28px!important;background:var(--paper);padding:56px 0;scroll-margin-top:90px}
 .head{display:flex;gap:18px;align-items:center;margin-bottom:26px}
 h2{font-size:clamp(28px,4.4vw,40px)}
 .head p{color:var(--muted)}
@@ -77,15 +81,22 @@ footer img{width:60px;height:60px;border-radius:50%;display:block;margin:0 auto 
 .pick{display:grid;grid-template-columns:52px minmax(0,1fr);column-gap:14px;padding:14px;border-radius:16px;align-items:center}
 .pick .ch{grid-row:1/4;width:52px;height:52px;font-size:28px}.pick h3{font-size:18px;margin:0}.pick p{font-size:15px}.pick b{font-size:15px;margin:2px 0 0;color:#a83a2c}.pick .go{display:none}
 .pick{padding-right:34px;position:relative}.pick::after{content:"";position:absolute;right:16px;top:50%;width:9px;height:9px;border:solid var(--sage);border-width:2px 2px 0 0;transform:translateY(-50%) rotate(45deg)}
-.course{padding:28px 0;scroll-margin-top:0}.teacher{padding:32px 0}
+.course{padding:12px 0 28px!important}.teacher{padding:32px 0}
 .head{gap:12px;margin-bottom:16px}.head .ch{width:48px;height:48px;font-size:26px}h2{font-size:26px}.head p{font-size:15px;line-height:1.4}
 .cols{gap:22px}.cols .info{order:-1}.info{padding:4px 16px 16px}
 dl div{grid-template-columns:88px minmax(0,1fr);padding:10px 0;font-size:16px}
 li{margin:6px 0;font-size:16px}.poster{max-width:none;margin-top:20px}
 .teacher .wrap{gap:24px}}
 @media(max-width:350px){.top .in{gap:4px;padding:6px 8px}.top nav a{padding:11px 6px;font-size:14px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
+<script>
+/* #hsk1, #tre-em, #hsk2 mở riêng từng khoá; không có thì hiện danh sách */
+const KHOA={hsk1:'Khoá HSK1 (3.0)','tre-em':'Khoá Tiếng Trung Trẻ em',hsk2:'Khoá HSK2 (3.0)'};
+function moKhoa(){const k=location.hash.slice(1),d=document.documentElement;
+  if(KHOA[k])d.dataset.khoa=k;else delete d.dataset.khoa;
+  document.title=(KHOA[k]||'Tuyển sinh')+' – Tiếng Trung QingChun 青春中文'}
+moKhoa();addEventListener('hashchange',()=>{moKhoa();scrollTo(0,0)});
+</script>
 </head>
 <body>
 <div class="top"><div class="in"><a class="lg" href="../"><img src="../logo.jpg" width="44" height="44" alt="Trang chủ QingChun"><span class="hs">青春中文</span></a>
@@ -103,6 +114,7 @@ li{margin:6px 0;font-size:16px}.poster{max-width:none;margin-top:20px}
 </nav>
 
 <section class="course" id="hsk1"><div class="wrap">
+  <a class="back" href="#">‹ Tất cả khoá học</a>
   <div class="head"><span class="ch" aria-hidden="true">一</span><div><h2>Khoá HSK1 (3.0)</h2><p>Khoá tiếng Trung dành cho người mới bắt đầu</p></div></div>
   <div class="cols">
     <div>
@@ -132,6 +144,7 @@ li{margin:6px 0;font-size:16px}.poster{max-width:none;margin-top:20px}
 </div></section>
 
 <section class="course" id="tre-em"><div class="wrap">
+  <a class="back" href="#">‹ Tất cả khoá học</a>
   <div class="head"><span class="ch" aria-hidden="true">童</span><div><h2>Khoá Tiếng Trung Trẻ em</h2><p>Cho bé 7 – 12 tuổi. Chuẩn bị sớm hôm nay, mở rộng cơ hội ngày mai!</p></div></div>
   <div class="cols">
     <div>
@@ -159,6 +172,7 @@ li{margin:6px 0;font-size:16px}.poster{max-width:none;margin-top:20px}
 </div></section>
 
 <section class="course" id="hsk2"><div class="wrap">
+  <a class="back" href="#">‹ Tất cả khoá học</a>
   <div class="head"><span class="ch" aria-hidden="true">二</span><div><h2>Khoá HSK2 (3.0)</h2><p>Khoá tiếng Trung dành cho người đã học HSK1</p></div></div>
   <div class="cols">
     <div>
@@ -187,7 +201,7 @@ li{margin:6px 0;font-size:16px}.poster{max-width:none;margin-top:20px}
 
 <section class="teacher"><div class="wrap">
   <div><h2>Cô Vũ Thị Thanh Xuân</h2><ul style="margin-top:14px"><li>Trình độ HSK6.</li><li>Cựu du học sinh Trung Quốc.</li><li>6 năm kinh nghiệm giảng dạy tiếng Trung.</li></ul></div>
-  <div class="contact"><p>Chưa biết nên học khoá nào? Nhắn cô để được tư vấn.</p><a class="btn" href="https://zalo.me/0961753888" target="_blank" rel="noopener">Nhắn Zalo cho cô</a><a class="btn" href="https://qrfy.io/M19dIudoCp" target="_blank" rel="noopener">Facebook của cô</a><a class="tel" href="tel:0961753888">0961 753 888</a></div>
+  <div class="contact"><p class="ask">Chưa biết nên học khoá nào? Nhắn cô để được tư vấn.</p><a class="btn" href="https://zalo.me/0961753888" target="_blank" rel="noopener">Nhắn Zalo cho cô</a><a class="btn" href="https://qrfy.io/M19dIudoCp" target="_blank" rel="noopener">Facebook của cô</a><a class="tel" href="tel:0961753888">0961 753 888</a></div>
 </div></section>
 
 <footer><img src="../logo.jpg" alt="">青春中文 · Tiếng Trung QingChun</footer>
