@@ -11,11 +11,12 @@
 <link rel="icon" href="../logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@700&text=%E3%80%82%E4%B8%80%E4%B8%96%E4%B8%AD%E4%BA%8C%E5%B0%B1%E6%83%B3%E6%88%90%E6%8E%A5%E6%96%87%E6%98%A5%E6%A2%A6%E7%95%8C%E7%AB%A5%E8%A8%80%E8%AE%A9%E8%AF%AD%E8%BF%9E%E9%9D%92%EF%BC%8C&display=swap" rel="stylesheet">
 <style>
 :root{--sage:#6f9a80;--sage-dark:#3f6b52;--sage-soft:#e8efe6;--cream:#f8f3e9;--paper:#fffdf8;--ink:#2b3a31;--muted:#5f6d63;--line:#e6e0d2}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{font:17px/1.6 'Be Vietnam Pro',sans-serif;color:var(--ink);background:var(--cream)}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--sage);outline-offset:3px}
@@ -25,6 +26,11 @@ h1,h2{font-family:'Playfair Display',serif;color:var(--sage-dark);line-height:1.
 .hero .zh{font:700 clamp(17px,2.6vw,24px)/1.4 'Noto Serif SC',serif;color:var(--sage);letter-spacing:.1em}
 h1{font-size:clamp(42px,7vw,72px);margin:12px 0}
 .hero p{max-width:36em;margin:0 auto;color:var(--muted)}
+/* thanh đầu trang */
+.top{background:#fff;border-bottom:1px solid var(--line)}
+.top .in{display:flex;align-items:center;gap:12px;max-width:1080px;margin:0 auto;padding:8px 20px}
+.top .lg{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 20px/1.1 'Noto Serif SC',serif;color:var(--sage-dark)}.top .lg img{width:44px;height:44px;border-radius:50%}
+.top nav{display:flex;margin-left:auto}.top nav a{padding:11px 12px;border-radius:8px;text-decoration:none;font-size:16px;font-weight:500;color:var(--muted);white-space:nowrap}.top nav a[aria-current]{background:var(--sage-soft);color:var(--sage-dark);font-weight:600}
 /* ba khoá */
 .picks{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding-bottom:56px}
 .pick{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:24px;text-decoration:none;transition:border-color .15s}
@@ -62,11 +68,28 @@ dt{color:var(--muted)}dd{font-weight:600}
 .tel{display:block;font-size:22px;font-weight:700;margin-top:14px;text-decoration:none}
 footer{text-align:center;padding:28px 16px 36px;color:var(--muted);font-size:15px}
 footer img{width:60px;height:60px;border-radius:50%;display:block;margin:0 auto 8px}
-@media(max-width:800px){.picks,.cols,.teacher .wrap{grid-template-columns:minmax(0,1fr)}.hero{padding:36px 0 28px}.picks{gap:14px;padding-bottom:40px}.course,.teacher{padding:40px 0}.info{padding:8px 18px 20px}dl div{grid-template-columns:96px 1fr}}
+@media(max-width:800px){
+.hs{display:none}.top .in{padding:6px 12px}.top nav a{padding:11px 9px;font-size:15px}
+.picks,.cols,.teacher .wrap{grid-template-columns:minmax(0,1fr)}
+.wrap{padding:0 16px}
+.hero{padding:24px 16px 20px}.hero .zh{font-size:15px;letter-spacing:.04em}h1{font-size:40px;margin:6px 0 8px}.hero p{font-size:16px}
+.picks{gap:10px;padding-bottom:28px}
+.pick{display:grid;grid-template-columns:52px minmax(0,1fr);column-gap:14px;padding:14px;border-radius:16px;align-items:center}
+.pick .ch{grid-row:1/4;width:52px;height:52px;font-size:28px}.pick h3{font-size:18px;margin:0}.pick p{font-size:15px}.pick b{font-size:15px;margin:2px 0 0;color:#a83a2c}.pick .go{display:none}
+.pick{padding-right:34px;position:relative}.pick::after{content:"";position:absolute;right:16px;top:50%;width:9px;height:9px;border:solid var(--sage);border-width:2px 2px 0 0;transform:translateY(-50%) rotate(45deg)}
+.course{padding:28px 0;scroll-margin-top:0}.teacher{padding:32px 0}
+.head{gap:12px;margin-bottom:16px}.head .ch{width:48px;height:48px;font-size:26px}h2{font-size:26px}.head p{font-size:15px;line-height:1.4}
+.cols{gap:22px}.cols .info{order:-1}.info{padding:4px 16px 16px}
+dl div{grid-template-columns:88px minmax(0,1fr);padding:10px 0;font-size:16px}
+li{margin:6px 0;font-size:16px}.poster{max-width:none;margin-top:20px}
+.teacher .wrap{gap:24px}}
+@media(max-width:350px){.top .in{gap:4px;padding:6px 8px}.top nav a{padding:11px 6px;font-size:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<div class="top"><div class="in"><a class="lg" href="../"><img src="../logo.jpg" width="44" height="44" alt="Trang chủ QingChun"><span class="hs">青春中文</span></a>
+<nav aria-label="Menu"><a href="./" aria-current="page">Tuyển sinh</a><a href="../" class="hs">Trang chủ</a><a href="../baigiang/">Bài giảng</a><a href="../#dashboard">Học tập</a><a href="../#pricing" class="hs">Bảng giá</a></nav></div></div>
 <header class="hero wrap">
   <div class="zh">让语言连接世界，让青春成就梦想。</div>
   <h1>Tuyển sinh</h1>
@@ -89,7 +112,7 @@ footer img{width:60px;height:60px;border-radius:50%;display:block;margin:0 auto 
       <ul><li>Phát âm chuẩn, nắm chắc pinyin và thanh điệu.</li><li>Nắm vững từ vựng và ngữ pháp cấp 1 khung HSK 3.0.</li><li>Đọc, viết được chữ Hán cơ bản, hiểu quy tắc bút thuận.</li><li>Tự giới thiệu, hỏi đáp và giao tiếp trong các tình huống thường ngày.</li><li>Sẵn sàng thi chứng chỉ HSK1 và học tiếp lên HSK2.</li></ul>
       <h3>Quyền lợi học viên</h3>
       <ul><li>Một buổi giao lưu với giáo viên người Trung Quốc.</li><li>Tặng lộ trình và tài liệu tự học từ cơ bản đến nâng cao.</li><li>Miễn phí nền tảng QingChun Chinese: flashcard, video bài giảng, luyện phát âm, thi thử.</li><li>Hướng dẫn kết hợp AI để học hiệu quả hơn mỗi ngày.</li><li>Tư vấn miễn phí lộ trình săn học bổng, du học Trung Quốc.</li></ul>
-      <a class="poster" data-end="2027-01-05" href="poster-hsk1.jpg" target="_blank" rel="noopener"><img src="poster-hsk1.jpg" width="1280" height="1600" alt="Poster tuyển sinh khoá HSK1 (3.0)"><span>Bấm để xem poster lớn</span></a>
+      <a class="poster" data-end="2027-01-05" href="poster-hsk1.jpg" target="_blank" rel="noopener"><img src="poster-hsk1-nho.jpg" width="1280" height="1600" loading="lazy" decoding="async" alt="Poster tuyển sinh khoá HSK1 (3.0)"><span>Bấm để xem poster lớn</span></a>
     </div>
     <div class="info">
       <dl>
@@ -116,7 +139,7 @@ footer img{width:60px;height:60px;border-radius:50%;display:block;margin:0 auto 
       <ul><li>Các bé từ 7 đến 12 tuổi.</li></ul>
       <h3>Điểm khác biệt tại QingChun</h3>
       <ul><li>Học tự nhiên với giáo trình YCT chuẩn quốc tế, kết hợp trò chơi tương tác.</li><li>Một buổi giao lưu trực tiếp với giáo viên người Trung Quốc.</li><li>Định hướng đường dài: tư vấn lộ trình học tập bài bản, thi chứng chỉ và săn học bổng du học.</li></ul>
-      <a class="poster" data-end="2026-12-30" href="poster-tre-em.jpg" target="_blank" rel="noopener"><img src="poster-tre-em.jpg" width="1280" height="1600" alt="Poster tuyển sinh khoá Tiếng Trung Trẻ em"><span>Bấm để xem poster lớn</span></a>
+      <a class="poster" data-end="2026-12-30" href="poster-tre-em.jpg" target="_blank" rel="noopener"><img src="poster-tre-em-nho.jpg" width="1280" height="1600" loading="lazy" decoding="async" alt="Poster tuyển sinh khoá Tiếng Trung Trẻ em"><span>Bấm để xem poster lớn</span></a>
     </div>
     <div class="info">
       <dl>
@@ -143,7 +166,7 @@ footer img{width:60px;height:60px;border-radius:50%;display:block;margin:0 auto 
       <ul><li>Người đã học HSK1 và muốn học tiếp.</li></ul>
       <h3>Quyền lợi học viên</h3>
       <ul><li>Một buổi giao lưu với giáo viên người Trung Quốc.</li><li>Tặng lộ trình và tài liệu tự học từ cơ bản đến nâng cao.</li><li>Miễn phí nền tảng QingChun Chinese: flashcard, video bài giảng, luyện phát âm, thi thử.</li><li>Hướng dẫn kết hợp AI để học hiệu quả hơn mỗi ngày.</li><li>Tư vấn miễn phí lộ trình săn học bổng, du học Trung Quốc.</li></ul>
-      <a class="poster" data-end="2027-01-31" href="poster-hsk2.jpg" target="_blank" rel="noopener"><img src="poster-hsk2.jpg" width="1280" height="1600" alt="Poster tuyển sinh khoá HSK2 (3.0)"><span>Bấm để xem poster lớn</span></a>
+      <a class="poster" data-end="2027-01-31" href="poster-hsk2.jpg" target="_blank" rel="noopener"><img src="poster-hsk2-nho.jpg" width="1280" height="1600" loading="lazy" decoding="async" alt="Poster tuyển sinh khoá HSK2 (3.0)"><span>Bấm để xem poster lớn</span></a>
     </div>
     <div class="info">
       <dl>
