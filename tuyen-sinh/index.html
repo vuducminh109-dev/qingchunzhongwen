@@ -8,13 +8,13 @@
 <meta property="og:title" content="Tuyển sinh – Tiếng Trung QingChun 青春中文">
 <meta property="og:description" content="Khoá Tiếng Trung Trẻ em, khoá HSK1 (3.0) và khoá HSK2 (3.0).">
 <meta property="og:image" content="https://qingchunchinese.com/logo.jpg">
-<link rel="icon" href="../logo.jpg">
+<link rel="icon" href="../favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@700&text=%E3%80%82%E4%B8%80%E4%B8%96%E4%B8%AD%E4%BA%8C%E5%B0%B1%E6%83%B3%E6%88%90%E6%8E%A5%E6%96%87%E6%98%A5%E6%A2%A6%E7%95%8C%E7%AB%A5%E8%A8%80%E8%AE%A9%E8%AF%AD%E8%BF%9E%E9%9D%92%EF%BC%8C&display=swap" rel="stylesheet">
 <style>
-:root{--sage:#6f9a80;--sage-dark:#3f6b52;--sage-soft:#e8efe6;--cream:#f8f3e9;--paper:#fffdf8;--ink:#2b3a31;--muted:#5f6d63;--line:#e6e0d2}
+:root{--sage:#3f776d;--sage-dark:#1b5048;--sage-soft:#e7eeed;--cream:#f8f3e9;--paper:#fffdf8;--ink:#2d3837;--muted:#606c6a;--line:#e6e0d2}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
 body{font:17px/1.6 'Be Vietnam Pro',sans-serif;color:var(--ink);background:var(--cream)}
@@ -29,7 +29,7 @@ h1{font-size:clamp(42px,7vw,72px);margin:12px 0}
 /* thanh đầu trang */
 .top{background:#fff;border-bottom:1px solid var(--line)}
 .top .in{display:flex;align-items:center;gap:12px;max-width:1080px;margin:0 auto;padding:8px 20px}
-.top .lg{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 20px/1.1 'Noto Serif SC',serif;color:var(--sage-dark)}.top .lg img{width:44px;height:44px;border-radius:50%}
+.top .lg{display:flex;align-items:center;gap:8px}.ld{width:46px;height:44px;flex:none;background:var(--sage-dark);-webkit-mask:url(../logo-dau.png) center/contain no-repeat;mask:url(../logo-dau.png) center/contain no-repeat}.lc{width:112px;height:40px;background:var(--sage-dark);-webkit-mask:url(../logo-chu.png) center/contain no-repeat;mask:url(../logo-chu.png) center/contain no-repeat}
 .top nav{display:flex;margin-left:auto}.top nav a{padding:11px 12px;border-radius:8px;text-decoration:none;font-size:16px;font-weight:500;color:var(--muted);white-space:nowrap}.top nav a[aria-current]{background:var(--sage-soft);color:var(--sage-dark);font-weight:600}
 /* ba khoá */
 .picks{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding-bottom:56px}
@@ -67,13 +67,12 @@ dt{color:var(--muted)}dd{font-weight:600}
 .poster{display:block;max-width:340px;margin-top:28px;font-size:15px;color:var(--sage-dark);text-underline-offset:4px}.poster img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:14px;margin-bottom:8px}
 .teacher{background:var(--sage-dark);color:#fff;padding:56px 0}
 .teacher .wrap{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
-.teacher h2{color:#fff}.teacher li::before{background:#b9d3c2}
+.teacher h2{color:#fff}.teacher li::before{background:#bcd0ce}
 .contact{text-align:center}.contact .btn{display:inline-flex;margin:14px 5px 0;background:#fff;color:var(--sage-dark)}.contact .btn:hover{background:var(--sage-soft)}
 .tel{display:block;font-size:22px;font-weight:700;margin-top:14px;text-decoration:none}
 footer{text-align:center;padding:28px 16px 36px;color:var(--muted);font-size:15px}
-footer img{width:60px;height:60px;border-radius:50%;display:block;margin:0 auto 8px}
 @media(max-width:800px){
-.hs{display:none}.top .in{padding:6px 12px}.top nav a{padding:11px 9px;font-size:15px}
+.hs{display:none}.lc{width:73px;height:26px}.ld{width:36px;height:35px}.top .lg{gap:5px}.top .in{padding:6px 12px}.top nav a{padding:11px 9px;font-size:15px}
 .picks,.cols,.teacher .wrap{grid-template-columns:minmax(0,1fr)}
 .wrap{padding:0 16px}
 .hero{padding:24px 16px 20px}.hero .zh{font-size:15px;letter-spacing:.04em}h1{font-size:40px;margin:6px 0 8px}.hero p{font-size:16px}
@@ -87,6 +86,7 @@ footer img{width:60px;height:60px;border-radius:50%;display:block;margin:0 auto 
 dl div{grid-template-columns:88px minmax(0,1fr);padding:10px 0;font-size:16px}
 li{margin:6px 0;font-size:16px}.poster{max-width:none;margin-top:20px}
 .teacher .wrap{gap:24px}}
+@media(max-width:480px){.top .lc{display:none}.ld{width:42px;height:41px}}
 @media(max-width:350px){.top .in{gap:4px;padding:6px 8px}.top nav a{padding:11px 6px;font-size:14px}}
 </style>
 <script>
@@ -99,7 +99,7 @@ moKhoa();addEventListener('hashchange',()=>{moKhoa();scrollTo(0,0)});
 </script>
 </head>
 <body>
-<div class="top"><div class="in"><a class="lg" href="../"><img src="../logo.jpg" width="44" height="44" alt="Trang chủ QingChun"><span class="hs">青春中文</span></a>
+<div class="top"><div class="in"><a class="lg" href="../"><span class="ld"></span><span class="lc" role="img" aria-label="青春中文 – Tiếng Trung QingChun, về trang chủ"></span></a>
 <nav aria-label="Menu"><a href="./" aria-current="page">Tuyển sinh</a><a href="../" class="hs">Trang chủ</a><a href="../baigiang/">Bài giảng</a><a href="../#dashboard">Học tập</a><a href="../#pricing" class="hs">Bảng giá</a></nav></div></div>
 <header class="hero wrap">
   <div class="zh">让语言连接世界，让青春成就梦想。</div>
@@ -204,6 +204,6 @@ moKhoa();addEventListener('hashchange',()=>{moKhoa();scrollTo(0,0)});
   <div class="contact"><p class="ask">Chưa biết nên học khoá nào? Nhắn cô để được tư vấn.</p><a class="btn" href="https://zalo.me/0961753888" target="_blank" rel="noopener">Nhắn Zalo cho cô</a><a class="btn" href="https://qrfy.io/M19dIudoCp" target="_blank" rel="noopener">Facebook của cô</a><a class="tel" href="tel:0961753888">0961 753 888</a></div>
 </div></section>
 
-<footer><img src="../logo.jpg" alt="">青春中文 · Tiếng Trung QingChun</footer>
+<footer><span class="ld" style="display:block;width:84px;height:81px;margin:0 auto 8px"></span><span class="lc" role="img" aria-label="青春中文 – Tiếng Trung QingChun" style="display:block;width:129px;height:46px;margin:0 auto"></span></footer>
 </body>
 </html>
