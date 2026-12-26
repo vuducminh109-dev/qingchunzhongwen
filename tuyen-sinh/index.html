@@ -38,7 +38,8 @@ h1{font-size:clamp(42px,7vw,72px);margin:12px 0}
 .pick .ch,.head .ch{font:700 32px/1 'Noto Serif SC',serif;width:60px;height:60px;border-radius:14px;display:grid;place-items:center;background:var(--sage-soft);color:var(--sage-dark);flex:none}
 .pick h3{font-size:21px;line-height:1.3;margin:16px 0 6px;color:var(--sage-dark)}
 .pick p{font-size:16px;color:var(--muted);flex:1}
-.pick b{display:block;margin-top:16px}
+.pick b{display:block;margin-top:16px;color:#b3261e}
+dd.kg{color:#b3261e}
 .pick .go{color:var(--sage-dark);font-weight:600;font-size:16px;margin-top:4px;text-decoration:underline;text-underline-offset:4px}
 /* từng khoá */
 /* mỗi lần chỉ hiện một khoá: data-khoa trên <html> là khoá đang mở */
@@ -78,7 +79,7 @@ footer{text-align:center;padding:28px 16px 36px;color:var(--muted);font-size:15p
 .hero{padding:24px 16px 20px}.hero .zh{font-size:15px;letter-spacing:.04em}h1{font-size:40px;margin:6px 0 8px}.hero p{font-size:16px}
 .picks{gap:10px;padding-bottom:28px}
 .pick{display:grid;grid-template-columns:52px minmax(0,1fr);column-gap:14px;padding:14px;border-radius:16px;align-items:center}
-.pick .ch{grid-row:1/4;width:52px;height:52px;font-size:28px}.pick h3{font-size:18px;margin:0}.pick p{font-size:15px}.pick b{font-size:15px;margin:2px 0 0;color:#a83a2c}.pick .go{display:none}
+.pick .ch{grid-row:1/4;width:52px;height:52px;font-size:28px}.pick h3{font-size:18px;margin:0}.pick p{font-size:15px}.pick b{font-size:15px;margin:2px 0 0;color:#b3261e}.pick .go{display:none}
 .pick{padding-right:34px;position:relative}.pick::after{content:"";position:absolute;right:16px;top:50%;width:9px;height:9px;border:solid var(--sage);border-width:2px 2px 0 0;transform:translateY(-50%) rotate(45deg)}
 .course{padding:12px 0 28px!important}.teacher{padding:32px 0}
 .head{gap:12px;margin-bottom:16px}.head .ch{width:48px;height:48px;font-size:26px}h2{font-size:26px}.head p{font-size:15px;line-height:1.4}
@@ -126,7 +127,7 @@ moKhoa();addEventListener('hashchange',()=>{moKhoa();scrollTo(0,0)});
     </div>
     <div class="info">
       <dl>
-        <div><dt>Khai giảng</dt><dd>Thứ Sáu, 15/01/2027</dd></div>
+        <div><dt>Khai giảng</dt><dd class="kg">Thứ Sáu, 15/01/2027</dd></div>
         <div><dt>Lịch học</dt><dd>Tối Thứ 6 hằng tuần, <span class="nw">20h00 – 21h00</span></dd></div>
         <div><dt>Thời lượng</dt><dd>18 buổi, mỗi tuần 1 buổi, kết thúc vào cuối tháng 5/2027</dd></div>
         <div><dt>Hình thức</dt><dd>Online qua Zoom</dd></div>
@@ -156,7 +157,7 @@ moKhoa();addEventListener('hashchange',()=>{moKhoa();scrollTo(0,0)});
     </div>
     <div class="info">
       <dl>
-        <div><dt>Khai giảng</dt><dd>Thứ Hai, 18/01/2027</dd></div>
+        <div><dt>Khai giảng</dt><dd class="kg">Thứ Hai, 18/01/2027</dd></div>
         <div><dt>Lịch học</dt><dd>Thứ 2 và Thứ 4, <span class="nw">20h00 – 21h30</span></dd></div>
         <div><dt>Thời lượng</dt><dd>20 buổi</dd></div>
         <div><dt>Hình thức</dt><dd>Online qua Zoom</dd></div>
@@ -184,7 +185,7 @@ moKhoa();addEventListener('hashchange',()=>{moKhoa();scrollTo(0,0)});
     </div>
     <div class="info">
       <dl>
-        <div><dt>Khai giảng</dt><dd>Thứ Năm, 25/02/2027</dd></div>
+        <div><dt>Khai giảng</dt><dd class="kg">Thứ Năm, 25/02/2027</dd></div>
         <div><dt>Lịch học</dt><dd>Thứ 3 và Thứ 5, <span class="nw">20h00 – 21h30</span></dd></div>
         <div><dt>Thời lượng</dt><dd>22 buổi</dd></div>
         <div><dt>Hình thức</dt><dd>Online qua Zoom</dd></div>
