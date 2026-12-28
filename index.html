@@ -48,7 +48,7 @@ button{cursor:pointer;border:0;background:none}:focus-visible{outline:3px solid 
 <header class="top"><div class="in">
   <a class="logo" href="#home" aria-label="青春中文 – Tiếng Trung QingChun"><span class="lgimg"></span><span class="lgt"></span></a>
   <form class="search" id="qform" role="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" placeholder="Tra từ: 汉字, pinyin hoặc tiếng Việt" aria-label="Tra từ điển"></form>
-  <nav class="tnav"><a href="tuyen-sinh/">Tuyển sinh</a><a href="#home" class="hide-s" data-n="home">Trang chủ</a><a href="baigiang/" class="bg-lop">Bài giảng</a><a href="#dashboard" data-n="app">Học tập</a><a href="#pricing" class="hide-s" data-n="pricing">Bảng giá</a></nav>
+  <nav class="tnav"><a href="tuyen-sinh/">Tuyển sinh</a><a href="#home" class="hide-s" data-n="home">Trang chủ</a><a href="baigiang/" class="bg-lop">Bài giảng</a><a href="#dashboard" data-n="app">Học tập</a></nav>
 </div></header>
 
 <!-- ============ TRANG CHỦ ============ -->
@@ -94,7 +94,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
       <h1 style="margin-top:16px">Học tiếng Trung bài bản, <span class="r">từ con số 0 đến HSK 9</span></h1>
       <p class="lead">Từ vựng, ngữ pháp, video bài giảng, phát âm và thi thử nằm chung một lộ trình. Gia sư AI giải thích theo đúng cấp độ của bạn.</p>
       <div class="tags"><span class="chip">HSK 1–9</span><span class="chip">AI Tutor</span><span class="chip">Video có phụ đề tương tác</span><span class="chip">Luyện phát âm</span></div>
-      <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn red" href="#dashboard">Bắt đầu học miễn phí</a><a class="btn ghost" href="#video">Xem bài giảng mẫu</a></div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn red" href="#dashboard">Bắt đầu học miễn phí</a></div>
     </div>
     <div class="pic" aria-hidden="true">
       <div class="tzg"><svg viewBox="0 0 200 200">
@@ -144,10 +144,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
     <div><h2>Bài giảng do giáo viên trực tiếp đứng lớp</h2><p class="mut">Mỗi video là một bài học tương tác: bật tắt phụ đề, hiện pinyin và bản dịch, bấm vào từ để tra nghĩa, rồi làm bài kiểm tra ngắn ngay sau khi xem.</p><a class="btn" href="#video">Vào thư viện video</a></div>
   </div></div>
 
-  <div class="band" style="background:var(--soft)"><div class="wrap" style="display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between">
-    <div><h2>Bắt đầu miễn phí, nâng cấp khi cần</h2><p class="mut" style="margin:0">Gói Pro từ 99.000₫/tháng. Gói Premium thêm AI Speaking và AI Writing.</p></div>
-    <a class="btn red" href="#pricing">Xem bảng giá</a>
-  </div></div>
+  <!-- Đã ẩn dải "Bắt đầu miễn phí, nâng cấp khi cần" + nút Xem bảng giá (27/12/2026) -->
 </section>
 
 <!-- ============ KHU HỌC TẬP ============ -->
@@ -2403,7 +2400,7 @@ const spk='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="c
 
 /* ---------- Điều hướng ---------- */
 const APP=['dashboard','vocab','grammar','books','video','podcast','pronounce','writing','tutor','exam','game','panda','teacher'];
-function route(){detOpen=detOpen&&location.hash==='#vocab';let v=(location.hash||'#home').slice(1);if(v==='khoa'||v==='tuyensinh'){location.replace('tuyen-sinh/');return}/* link cũ */if(![...APP,'home','pricing'].includes(v))v='home';
+function route(){detOpen=detOpen&&location.hash==='#vocab';let v=(location.hash||'#home').slice(1);if(v==='khoa'||v==='tuyensinh'){location.replace('tuyen-sinh/');return}/* link cũ */if(![...APP,'home'].includes(v))v='home';/* Bảng giá đang ẩn: thêm lại 'pricing' vào danh sách để hiện */
   $$('[data-v]').forEach(s=>s.hidden=s.dataset.v!==v);$('#app').hidden=!APP.includes(v);
   $$('.side a').forEach(a=>a.classList.toggle('on',a.dataset.n===(v==='panda'?'game':v)));
   $$('.tnav a').forEach(a=>a.classList.toggle('on',a.dataset.n===v||(a.dataset.n==='app'&&APP.includes(v))));
