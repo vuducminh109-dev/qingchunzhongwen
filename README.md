@@ -13,6 +13,7 @@ Trang giới thiệu khoá HSK1 dành cho người mới bắt đầu.
 
 - `index.html` – web học tiếng Trung 青春中文 / QingChun HSK (HSK 1–6, chuẩn 3.0): từ vựng, ngữ pháp, sách HSK 3.0, video, podcast, luyện viết, thi thử, trò chơi. Đây là trang mở ra khi vào qingchunchinese.com.
 - `tuyen-sinh/index.html` – trang tuyển sinh (HSK1, Tiếng Trung Trẻ em, HSK2), trang riêng mở từ mục "Tuyển sinh" trên thanh đầu trang.
-- `khoa-hsk1/index.html` – trang giới thiệu riêng khoá HSK1 (3.0), giữ lại cho các link đã gửi.
-- `sach/` – giáo trình tương tác (HSK 1, HSK 4).
+- `khoa-hsk1/index.html` – chuyển hướng về `tuyen-sinh/#hsk1` cho các link đã gửi (thông tin khoá chỉ sửa ở `tuyen-sinh/`).
+- `baigiang/` – mục lục bài giảng và 15 bài HSK1; `lop/` – giáo trình trên lớp, luyện viết.
+- `404.html`, `robots.txt`, `sitemap.xml` – trang báo lỗi link và khai báo cho Google.
 - `qingchun/` – chỉ chuyển hướng về trang chủ cho các link cũ.
