@@ -1,0 +1,5 @@
+/* Menu 6 tab: hàng ngang trên máy tính, nút Menu trên điện thoại */
+.qcn{position:relative;font-family:"Be Vietnam Pro",system-ui,sans-serif}.qcn a{display:inline-block;padding:10px 11px;border-radius:8px;text-decoration:none;font-size:16px;font-weight:500;line-height:1.5;color:#56635f;white-space:nowrap}.qcn a:hover{background:#f0f6f3}.qcn a[aria-current]{background:#dcefe6;color:#1b5048;font-weight:700}
+.qcn>div{display:flex}.qcn button{display:none}
+@media(max-width:1060px){.qcn button{display:flex;align-items:center;gap:9px;min-height:44px;padding:0 14px;border:1px solid #cfdcd6;border-radius:99px;background:#fff;color:#1b5048;font:700 15px "Be Vietnam Pro",system-ui,sans-serif;cursor:pointer}.qcn button i{width:16px;height:12px;border:solid currentColor;border-width:2px 0;background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat}
+.qcn>div{display:none;position:absolute;right:0;top:calc(100% + 8px);z-index:50;width:min(260px,80vw);padding:8px;border:1px solid #dfe5e0;border-radius:16px;background:#fff;box-shadow:0 18px 44px rgba(27,80,72,.22)}.qcn.mo>div{display:grid}.qcn a{padding:12px 14px;font-size:17px}}

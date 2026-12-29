@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><title>QINGCHUNCHINESE HSK1 3.0 (Bản Riêng)</title>
+<meta name="robots" content="noindex,nofollow"><title>Bài giảng HSK1 (3.0) - Lớp H1K11</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Serif+SC:wght@500;700&display=swap">
@@ -640,7 +640,7 @@ html[data-part=hub] header .brand .bt i{color:#7a7f8b}
 <nav class="lbar" aria-label="Danh sách bài"><div class="lrow"><button class="la" id="lprev" aria-label="Cuộn sang trái">‹</button><div class="wrap" id="lbar"></div><button class="la" id="lnext" aria-label="Cuộn sang phải">›</button></div></nav>
 <main id="app"><div class="wrap" style="padding:40px 16px">Đang tải bài học…</div></main>
 
-<footer><div class="wrap"><span class="fl"><img data-logo="mark" alt="" width="38" height="38"></span><span>青春中文 · Tiếng Trung QingChun · QINGCHUNCHINESE HSK1 3.0 (Bản Riêng). Nội dung giáo trình theo sách <span class="hz">新HSK教程1</span> (bản tiếng Việt). Phát âm dùng giọng đọc tiếng Trung có sẵn trên thiết bị. Điểm danh, bài tập và tiến độ chỉ lưu trong trình duyệt của thiết bị này.</span></div></footer>
+<footer><div class="wrap"><span class="fl"><img data-logo="mark" alt="" width="38" height="38"></span><span>青春中文 · Tiếng Trung QingChun · Bài giảng HSK1 (3.0) - Lớp H1K11. Nội dung giáo trình theo sách <span class="hz">新HSK教程1</span> (bản tiếng Việt). Phát âm dùng giọng đọc tiếng Trung có sẵn trên thiết bị. Điểm danh, bài tập và tiến độ chỉ lưu trong trình duyệt của thiết bị này.</span></div></footer>
 
 <script>
 {
@@ -1301,7 +1301,7 @@ function hub(){
   let pend=0;CL.hw.forEach(h=>CL.roster.forEach(n=>h.tasks.forEach(t=>{if(!((h.done[n]||{})[t.id]>0))pend++})));
   const G=[["雪","xuě","tuyết","雪很漂亮。","Xuě hěn piàoliang.","ph1"],["湖","hú","hồ","这个湖很漂亮。","Zhège hú hěn piàoliang.","ph2"],["山","shān","núi","我想去山里玩。","Wǒ xiǎng qù shān li wán.","ph3"],["桥","qiáo","cầu","桥上有人。","Qiáo shang yǒu rén.","ph4"]];
   app.innerHTML=`<section class="hero2"><div class="wrap hero2in"><div class="lmark" style="--m:url('${ASSET.mark}')" role="img" aria-label="Logo Tiếng Trung QingChun"></div>
-  <div><div class="kick2"><i></i>${fmtD(d)} · HSK 1 · CHUẨN HSK 3.0 · BẢN RIÊNG</div>
+  <div><div class="kick2"><i></i>${fmtD(d)} · HSK 1 · CHUẨN HSK 3.0 · LỚP H1K11</div>
   <h1 class="lchu" aria-label="青春中文 – Tiếng Trung QingChun"></h1>
   <p class="slogan">Học tiếng Trung và <em>nói ngay từ buổi đầu tiên</em></p>
   <div class="cta"><a class="b1" href="#warmup/dd">▶ Bắt đầu buổi học</a><a class="b2" href="#ngu-am-1">Mở giáo trình</a></div>
@@ -1404,7 +1404,7 @@ function route(){
   else if(m=h.match(/^ngu-am-([1-5])$/))phon(+m[1]);
   else if(m=h.match(/^bai-(\d+)$/))lesson(+m[1]);
   else if(k==="viet")viet(sub);else if(h==="on-tap")review();else if(h==="tu-dien")dict();else home();
-  document.title="QINGCHUNCHINESE HSK1 3.0 (Bản Riêng)";
+  document.title="Bài giảng HSK1 (3.0) - Lớp H1K11";
   window.scrollTo(0,0);
 }
 window.addEventListener("hashchange",route);

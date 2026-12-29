@@ -11,10 +11,13 @@ Trang giới thiệu khoá HSK1 dành cho người mới bắt đầu.
 
 ## Cấu trúc web (qingchunchinese.com)
 
-- `index.html` – trang chủ: giới thiệu lớp, lịch khai giảng, cô giáo, nút Zalo. Lịch khai giảng ở đây (mảng `L`) phải khớp với `tuyen-sinh/index.html`.
+- `lich.js` – lịch khai giảng, CHỈ sửa ở đây; Trang chủ, Khóa học, Lịch khai giảng tự đổi theo, hết ngày khai giảng lớp tự khóa.
+- `chung.js`, `chung.css`, `menu.css` – menu các tab (mảng `TAB`), giao diện chung.
+- `index.html` – trang chủ.
+- `lich-khai-giang/`, `du-hoc/` – hai tab riêng.
 - `hoc/index.html` – khu tự học HSK 1–6: từ vựng, ngữ pháp, podcast, phát âm, thi thử, trò chơi. Link cũ dạng `/#vocab` tự chuyển sang đây.
-- `tuyen-sinh/index.html` – trang tuyển sinh (HSK1, Tiếng Trung Trẻ em, HSK2), trang riêng mở từ mục "Tuyển sinh" trên thanh đầu trang.
-- `khoa-hsk1/index.html` – chuyển hướng về `tuyen-sinh/#hsk1` cho các link đã gửi (thông tin khoá chỉ sửa ở `tuyen-sinh/`).
+- `khoa-hoc/index.html` – khóa học HSK1–4, Trẻ em và lộ trình (`#lo-trinh`). `tuyen-sinh/` chuyển hướng về đây.
+- `khoa-hsk1/index.html` – chuyển hướng về `khoa-hoc/#hsk1` cho các link đã gửi (thông tin khoá chỉ sửa ở `khoa-hoc/`).
 - `baigiang/` – mục lục bài giảng và 15 bài HSK1; `lop/` – giáo trình trên lớp, luyện viết.
 - `404.html`, `robots.txt`, `sitemap.xml` – trang báo lỗi link và khai báo cho Google.
 - `qingchun/` – chỉ chuyển hướng về trang chủ cho các link cũ.

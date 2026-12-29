@@ -1,0 +1,18 @@
+/* Dùng chung mọi trang: thanh menu (thêm hoặc đổi tab ở TAB) và cách tính lớp còn mở */
+const QC=(()=>{
+const TAB=[['','Trang chủ'],['khoa-hoc/','Khóa học'],['lich-khai-giang/','Lịch khai giảng'],['hoc/','Học tập'],['baigiang/','Bài giảng'],['du-hoc/','Du học']];
+const goc=new URL('.',document.currentScript.src).href,ZALO='https://zalo.me/0961753888';
+const menu=dang=>{document.currentScript.insertAdjacentHTML('afterend',`<nav class="qcn" aria-label="Menu chính"><button type="button" aria-expanded="false" aria-controls="qcm"><i></i>Menu</button><div id="qcm">${TAB.map(([u,t])=>`<a href="${goc}${u}"${u===dang?' aria-current="page"':''}>${t}</a>`).join('')}</div></nav>`);
+  const n=document.querySelector('.qcn'),b=n.querySelector('button'),dat=m=>{n.classList.toggle('mo',m);b.setAttribute('aria-expanded',m)};
+  b.onclick=()=>dat(!n.classList.contains('mo'));
+  document.addEventListener('click',e=>{if(!n.contains(e.target))dat(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape')dat(false)})};
+const nay=()=>Date.parse(new Date(Date.now()+7*36e5).toISOString().slice(0,10));
+const THU=['Chủ Nhật','Thứ Hai','Thứ Ba','Thứ Tư','Thứ Năm','Thứ Sáu','Thứ Bảy'];
+/* con: số ngày còn lại; null là chưa có lịch, số âm là đã khóa */
+const lop=()=>LICH.map(l=>{const t=l.ngay?Date.parse(l.ngay):null,[y,m,d]=l.ngay.split('-'),con=t===null?null:Math.round((t-nay())/864e5);
+  return{...l,con,mo:con!==null&&con>=0,khoaLop:con!==null&&con<0,thu:t===null?'':THU[new Date(t).getUTCDay()],ngan:t===null?'':`${d}/${m}`,day:t===null?'':`${d}/${m}/${y}`,
+  chu:con===null?'Đang xếp lịch':con>1?`Còn ${con} ngày`:con===1?'Ngày mai khai giảng':con===0?'Khai giảng hôm nay':'Đã khóa đăng ký'}});
+/* đợt gần nhất của một khóa: ưu tiên lớp còn mở, rồi lớp chưa có lịch, sau cùng là lớp đã khóa */
+const dot=k=>{const a=lop().filter(l=>l.khoa===k);return a.filter(l=>l.mo).sort((x,y)=>x.con-y.con)[0]||a.find(l=>l.con===null)||a.sort((x,y)=>y.con-x.con)[0]};
+const hang=l=>`<div class="row${l.khoaLop?' dong':''}"><div class="day"><span>${l.thu||'Lịch'}</span><b>${l.ngan||'Sắp có'}</b></div><h3>${l.ten}<small>${l.ai}</small></h3><div>${l.gio?l.gio+'<br>':''}${l.buoi} buổi · <span class="con">${l.chu}</span></div>${l.khoaLop?'<span class="het">Đã khóa đăng ký</span>':`<a href="${goc}khoa-hoc/#${l.khoa}">${l.con===null?'Xem khóa học':'Xem và đăng ký'}</a>`}</div>`;
+return{menu,lop,dot,hang,goc,ZALO}})();
