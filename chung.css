@@ -11,7 +11,7 @@ h1,h2,h3{line-height:1.12;letter-spacing:-.02em;font-weight:800;text-wrap:balanc
 header.dau{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid var(--line)}header.dau .w{display:flex;align-items:center;gap:10px;min-height:62px}
 .lg{display:flex;align-items:center;gap:8px;margin-right:auto}.lg i{background:var(--g);-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat;height:44px;flex:none}.lg i:first-child{--m:url(logo-dau.png);width:46px}.lg i+i{--m:url(logo-chu.png);width:112px}
 header.dau .btn{min-height:44px;padding:6px 20px;font-size:16px;white-space:nowrap}
-.nen{background-image:linear-gradient(#e3efea 1px,transparent 1px),linear-gradient(90deg,#e3efea 1px,transparent 1px);background-size:56px 56px;background-position:-1px -1px}
+.nen{background:#fcf8ef}
 .row{display:grid;grid-template-columns:150px 1.2fr 1.3fr 150px;gap:8px 28px;align-items:center;background:#fff;border-radius:20px;padding:18px 26px 18px 18px;margin-top:14px;box-shadow:0 1px 0 var(--line)}
 .day{background:var(--r);color:#fff;border-radius:14px;text-align:center;padding:12px 6px;line-height:1.15}.day b{display:block;font-size:30px;font-weight:800;letter-spacing:-.02em;white-space:nowrap}.day span{font-size:14px;font-weight:600}
 .ud{display:table;margin-top:14px;padding:6px 18px;border-radius:99px;background:var(--r);color:#fff;font-weight:700}
