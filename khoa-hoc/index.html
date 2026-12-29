@@ -18,9 +18,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@700&text=%E4%B8%89%E5%9B%9B%E3%80%82%E4%B8%80%E4%B8%96%E4%B8%AD%E4%BA%8C%E5%B0%B1%E6%83%B3%E6%88%90%E6%8E%A5%E6%96%87%E6%98%A5%E6%A2%A6%E7%95%8C%E7%AB%A5%E8%A8%80%E8%AE%A9%E8%AF%AD%E8%BF%9E%E9%9D%92%EF%BC%8C&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../chung.css">
 <style>
-:root{--sage:#3f776d;--sage-dark:#1b5048;--sage-soft:#e7eeed;--cream:#f8f3e9;--paper:#fffdf8;--ink:#2d3837;--muted:#606c6a;--line:#e6e0d2;--red:#c4231f;--red-soft:#fdebe8;--c:#1f7a5c;--c-dark:#14573f;--c-soft:#e0f1e9}
-/* màu riêng từng khóa: Trẻ em cam, HSK1 xanh lá, HSK2 xanh dương */
-.k-te{--c:#e0662a;--c-dark:#a8420f;--c-soft:#ffeadb}.k-h2{--c:#2f6bb3;--c-dark:#1f4b82;--c-soft:#e2edf9}
+:root{--sage:#3f776d;--sage-dark:#1b5048;--sage-soft:#e7eeed;--cream:#f8f3e9;--paper:#fffdf8;--ink:#2d3837;--muted:#606c6a;--line:#e6e0d2;--red:#b8301f;--red-soft:#fdebe8;--c:#4d8064;--c-dark:#1f5a40;--c-soft:#e3f0e7}
+/* màu riêng từng khóa, cùng tông hai poster lộ trình: xanh lá, đất nung, vàng đất, kem */
+.k-te{--c:#c9704f;--c-dark:#91401f;--c-soft:#fbe8de}.k-h2{--c:#1f6b63;--c-dark:#174f49;--c-soft:#d9ebe8}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
 body{font:17px/1.6 'Be Vietnam Pro',sans-serif;color:var(--ink);background:var(--cream)}
@@ -29,7 +29,7 @@ a{color:inherit}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 h1,h2{font-weight:800;letter-spacing:-.02em;color:var(--sage-dark);line-height:1.15;text-wrap:balance;font-variant-numeric:lining-nums}
 .hero{text-align:center;padding:52px 0 36px}
-.bgh{background:linear-gradient(180deg,#dcefe6 0,#f3f3e8 62%,var(--cream) 100%)}
+.bgh{background:#fff linear-gradient(#e3efea 1px,transparent 1px) -1px -1px/56px 56px;background-image:linear-gradient(#e3efea 1px,transparent 1px),linear-gradient(90deg,#e3efea 1px,transparent 1px)}
 .hero .zh{font:700 clamp(17px,2.6vw,24px)/1.4 'Noto Sans SC','Be Vietnam Pro',sans-serif;color:var(--sage);letter-spacing:.1em}
 h1{font-size:clamp(42px,7vw,72px);margin:12px 0}
 .hero p{max-width:36em;margin:0 auto;color:var(--muted)}
@@ -70,14 +70,14 @@ dt{color:var(--muted)}dd{font-weight:600}
 .nw{white-space:nowrap}
 .price{font-size:28px;font-weight:800;color:var(--c-dark);line-height:1.2}
 .fee s{color:var(--muted);font-weight:500}.fee .price{display:block}.fee small{display:block;color:var(--red);font-size:15px;margin-top:4px}
-.btn{display:flex;align-items:center;justify-content:center;min-height:52px;margin-top:20px;padding:10px 24px;border-radius:999px;background:#0062f0;color:#fff;text-decoration:none;font-weight:700}
-.btn:hover{background:#0052cc}
+.btn{display:flex;align-items:center;justify-content:center;min-height:52px;margin-top:20px;padding:10px 24px;border-radius:999px;background:#1b5048;color:#fff;text-decoration:none;font-weight:700}
+.btn:hover{background:#123a34}
 .btn.fb{margin-top:10px;background:none;color:var(--sage-dark);border:2px solid var(--sage)}.btn.fb:hover{background:var(--sage-soft)}
 .poster{display:block;max-width:340px;margin-top:28px;font-size:15px;color:var(--sage-dark);text-underline-offset:4px}.poster img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:14px;margin-bottom:8px}
 .teacher{background:#dcefe6;color:var(--ink);padding:56px 0}
 .teacher .wrap{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
-.teacher li::before{background:#c9531b}
-.contact{text-align:center}.contact .btn{display:inline-flex;margin:14px 5px 0;background:#fff;color:var(--sage-dark)}.contact .btn:hover{background:var(--sage-soft)}.contact .btn.z{background:#c9531b;color:#fff}.contact .btn.z:hover{background:#a8420f}
+.teacher li::before{background:#1b5048}
+.contact{text-align:center}.contact .btn{display:inline-flex;margin:14px 5px 0;background:#fff;color:var(--sage-dark)}.contact .btn:hover{background:var(--sage-soft)}.contact .btn.z{background:#1b5048;color:#fff}.contact .btn.z:hover{background:#123a34}
 .tel{display:block;font-size:22px;font-weight:700;margin-top:14px;text-decoration:none}
 footer{text-align:center;padding:28px 16px 36px;color:var(--muted);font-size:15px}
 @media(max-width:800px){
@@ -97,19 +97,23 @@ li{margin:6px 0;font-size:16px}.poster{max-width:none;margin-top:20px}
 .teacher .wrap{gap:24px}}
 @media(max-width:480px){.top .lc{display:none}.ld{width:42px;height:41px}}
 @media(max-width:350px){.top .in{gap:4px;padding:6px 8px}.top nav a{padding:11px 6px;font-size:14px}}
-dd .onl{margin-top:0;white-space:nowrap}.onl.to{margin:16px auto 0;padding:8px 20px;font-size:17px;background:#2f6bb3;color:#fff}
-.k-11{--c:#8f6a0c;--c-dark:#6b4e06;--c-soft:#fbf0cf}.k-11 .ch{font-family:inherit;letter-spacing:-.04em}
-.k-h3{--c:#7a4fb0;--c-dark:#54318a;--c-soft:#efe6fa}.k-h4{--c:#b0456f;--c-dark:#852a4f;--c-soft:#fbe4ec}
-header.dau .btn{margin:0;background:#c9531b;color:#fff;width:auto}header.dau .btn:hover{background:#a8420f}
+dd .onl{margin-top:0;white-space:nowrap}.onl.to{margin:16px auto 0;padding:8px 20px;font-size:17px;background:#deeae1;color:#1b4332;text-wrap:balance}
+.k-11{--c:#737a45;--c-dark:#4c5228;--c-soft:#eef0dd}.k-11 .ch{font-family:inherit;letter-spacing:-.04em}
+.k-h3{--c:#c08a2e;--c-dark:#76500f;--c-soft:#faefd6}.k-h4{--c:#9c4a3a;--c-dark:#7a2f22;--c-soft:#f5dfd9}
+header.dau .btn{margin:0;background:#1b5048;color:#fff;width:auto}header.dau .btn:hover{background:#123a34}
 header.dau .w{max-width:1160px;padding:0 max(20px,3vw)}.picks{grid-template-columns:repeat(6,1fr)}.pick{grid-column:span 2}
 .con.cho0{background:#e4e9e6;color:#3d504b}.con.khoa0{background:#78827f}.pick b.cho1,.kg .cho1{color:var(--c-dark)}
 .off{background:#e4e6e3!important;color:#5d6764!important;pointer-events:none}
-.lt{background:#fff;padding:56px 0}.lt p{color:var(--muted);margin-top:8px}html[data-khoa] .lt{display:none}
+.lt{background:#fbf7ee;padding:56px 0}.lt p{color:var(--muted);margin-top:8px}html[data-khoa] .lt{display:none}
 .lr{display:grid;grid-template-columns:120px 1fr 110px 90px 120px;gap:0 20px;align-items:center;border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:10px;background:#fff}
-.lr>:first-child{background:var(--x);color:#fff;align-self:stretch;display:grid;place-content:center;text-align:center;padding:14px 6px;font-weight:800;font-size:22px;line-height:1.2}.lr small{display:block;font-size:14px;font-weight:500}
-.lr p{color:var(--ink);margin:0;padding:12px 0;line-height:1.45}.lr>div{text-align:center;line-height:1.25}.lr>div b{display:block;font-size:21px;color:var(--sage-dark)}.lr>div:last-child b{color:var(--red)}.lr>div small{color:var(--muted)}
+.lr>:first-child{background:var(--x2);color:#fff;align-self:stretch;display:grid;place-content:center;text-align:center;padding:14px 6px;font-weight:800;font-size:22px;line-height:1.2}.lr small{display:block;font-size:14px;font-weight:500}
+.lr p{color:var(--ink);margin:0;padding:12px 0;line-height:1.45}.lr>div{text-align:center;line-height:1.25}.lr>div b{display:block;font-size:21px;color:var(--sage-dark)}.lr>div:last-child b{color:var(--red);white-space:nowrap}.lr>div small{color:var(--muted)}
+.nghia{margin-top:6px!important;font-size:17px;font-weight:600;color:var(--sage-dark)!important;text-wrap:balance}
+.nhip{display:inline-flex;gap:4px;margin:20px 0 10px;padding:5px;border-radius:99px;background:#eef1ee}.nhip button{min-height:48px;padding:0 26px;border:0;border-radius:99px;background:none;font:inherit;font-weight:700;color:#4a5753;cursor:pointer}.nhip [aria-pressed=true]{background:#1b4332;color:#fff}.b3 .nhip [aria-pressed=true]{background:#84362a}
+.lt i{font-style:normal}.t3,.b3 .t2{display:none}.b3 .t3{display:inline}.b3 .lr>:first-child{background:var(--x3)}.b3 .lr>div b{color:#84362a}.b3 .lr>div:last-child b{color:#1b4332}
+.lt .moc{margin-top:10px;padding:10px 18px;border-radius:12px;background:#f6e2dc;color:#84301f;text-align:center;line-height:1.45}.lt.b3 .moc{background:#deeae1;color:#1b4332}.lt .cao{margin-top:14px;padding:10px 18px;border:2px dashed #417259;border-radius:12px;color:#1b4332;text-align:center;line-height:1.45}.lt.b3 .cao{border-color:#a05040;color:#84362a}
 .note{font-size:15px!important;line-height:1.5}
-@media(max-width:800px){.pick{grid-column:1/-1}.lt{padding:36px 0}.lr{grid-template-columns:84px repeat(3,1fr);gap:0 6px}.lr>:first-child{grid-row:1/3;font-size:19px}.lr p{grid-column:2/5;padding:12px 10px 4px;font-size:16px}.lr>div{padding:4px 0 12px}.lr>div b{font-size:17px}}
+@media(max-width:800px){.pick{grid-column:1/-1}.lt{padding:36px 0}.lr{grid-template-columns:72px 1fr .8fr 1.2fr;gap:0 4px}.lr>:first-child{grid-row:1/3;font-size:19px}.lr p{grid-column:2/5;padding:12px 10px 4px;font-size:16px}.lr>div{padding:4px 0 12px}.lr>div b{font-size:16px}}
 </style>
 <link rel="stylesheet" href="../menu.css">
 <script src="../lich.js"></script><script src="../chung.js"></script>
@@ -127,6 +131,7 @@ moKhoa();addEventListener('hashchange',()=>{moKhoa();if(location.hash==='#lo-tri
 <script>QC.menu('khoa-hoc/')</script><a class="btn" href="https://zalo.me/0961753888" target="_blank" rel="noopener">Nhắn Zalo</a></div></header>
 <div class="bgh"><header class="hero wrap">
   <div class="zh">让语言连接世界，让青春成就梦想。</div>
+  <p class="nghia">Để ngôn ngữ kết nối thế giới, để thanh xuân chắp cánh ước mơ.</p>
   <h1>Khóa học</h1>
   <p>Tiếng Trung Trẻ em, HSK1 đến HSK4 và học 1:1 với cô. Chọn khóa để xem thông tin, hoặc <a href="#lo-trinh">xem lộ trình học</a>.</p>
   <p class="onl to">Các lớp HSK và Trẻ em học online qua Zoom</p>
@@ -298,13 +303,18 @@ moKhoa();addEventListener('hashchange',()=>{moKhoa();if(location.hash==='#lo-tri
 </div></section>
 
 <section class="lt" id="lo-trinh"><div class="wrap"><h2>Lộ trình HSK1 đến HSK6</h2><p>Từ con số 0 đến khả năng sử dụng tiếng Trung trong học tập và công việc. QingChun có lớp từ HSK1 đến HSK4.</p>
-<div class="lr" style="--x:#5f8f70"><span>HSK1<small>A1</small></span><p>Giao tiếp cơ bản, giới thiệu bản thân, hỏi đáp thông tin đơn giản</p><div><b>300</b><small>từ vựng</small></div><div><b>20</b><small>buổi học</small></div><div><b>2,5 tháng</b><small>từ số 0</small></div></div>
-<div class="lr" style="--x:#4d8064"><span>HSK2<small>A2</small></span><p>Giao tiếp trong các tình huống sinh hoạt thường ngày</p><div><b>500</b><small>từ vựng</small></div><div><b>22</b><small>buổi học</small></div><div><b>5 tháng</b><small>từ số 0</small></div></div>
-<div class="lr" style="--x:#417259"><span>HSK3<small>B1</small></span><p>Trao đổi về các chủ đề quen thuộc trong cuộc sống, học tập</p><div><b>1.000</b><small>từ vựng</small></div><div><b>28</b><small>buổi học</small></div><div><b>8 tháng</b><small>từ số 0</small></div></div>
-<div class="lr" style="--x:#34644d"><span>HSK4<small>B2</small></span><p>Giao tiếp tương đối độc lập trong học tập, công việc và đời sống</p><div><b>2.000</b><small>từ vựng</small></div><div><b>48</b><small>buổi học</small></div><div><b>14 tháng</b><small>từ số 0</small></div></div>
-<div class="lr" style="--x:#28543f"><span>HSK5<small>C1</small></span><p>Đọc hiểu văn bản, trao đổi và trình bày quan điểm về nhiều chủ đề</p><div><b>3.600</b><small>từ vựng</small></div><div><b>58</b><small>buổi học</small></div><div><b>21 tháng</b><small>từ số 0</small></div></div>
-<div class="lr" style="--x:#1c4432"><span>HSK6<small>C2</small></span><p>Sử dụng tiếng Trung thành thạo trong nhiều tình huống phức tạp</p><div><b>5.400</b><small>từ vựng</small></div><div><b>88</b><small>buổi học</small></div><div><b>2,5 năm</b><small>từ số 0</small></div></div>
-<p class="note">Thời gian dự kiến khi học 2 buổi/tuần, tham gia đầy đủ và tự ôn tập; tiến độ thực tế có thể khác, nhất là từ HSK4. Năng lực đạt được là mục tiêu đào tạo. Từ vựng tích lũy theo HSK 3.0. Đối chiếu CEFR theo thông báo của CTI ngày 4/12/2026.</p></div></section>
+<div class="nhip" role="group" aria-label="Chọn nhịp học"><button type="button" data-n="2" aria-pressed="true">2 buổi/tuần</button><button type="button" data-n="3" aria-pressed="false">3 buổi/tuần</button></div>
+<div class="lr" style="--x3:#b9705d;--x2:#5f8f70"><span>HSK1<small>A1</small></span><p>Giao tiếp cơ bản, giới thiệu bản thân, hỏi đáp thông tin đơn giản</p><div><b>300</b><small>từ tích lũy</small></div><div><b>20</b><small>buổi học</small></div><div><b><i class="t2">2,5 tháng</i><i class="t3">1,5 tháng</i></b><small>thời gian</small></div></div>
+<div class="lr" style="--x3:#ab5f4c;--x2:#4d8064"><span>HSK2<small>A2</small></span><p>Giao tiếp trong các tình huống sinh hoạt thường ngày</p><div><b>500</b><small>từ tích lũy</small></div><div><b>22</b><small>buổi học</small></div><div><b><i class="t2">2,5 tháng</i><i class="t3">2 tháng</i></b><small>thời gian</small></div></div>
+<div class="lr" style="--x3:#a05040;--x2:#417259"><span>HSK3<small>B1</small></span><p>Trao đổi về các chủ đề quen thuộc trong cuộc sống, học tập</p><div><b>1.000</b><small>từ tích lũy</small></div><div><b>28</b><small>buổi học</small></div><div><b><i class="t2">3,5 tháng</i><i class="t3">2,5 tháng</i></b><small>thời gian</small></div></div>
+<p class="moc"><b>HSK3:</b> Có nền tảng giao tiếp trong các tình huống thông dụng</p>
+<div class="lr" style="--x3:#934234;--x2:#34644d"><span>HSK4<small>B2</small></span><p>Giao tiếp tương đối độc lập trong học tập, công việc và đời sống</p><div><b>2.000</b><small>từ tích lũy</small></div><div><b>48</b><small>buổi học</small></div><div><b><i class="t2">5,5 tháng</i><i class="t3">4 tháng</i></b><small>thời gian</small></div></div>
+<p class="moc"><b>HSK4:</b> Mở rộng cơ hội học tập, làm việc và phát triển nghề nghiệp</p>
+<div class="lr" style="--x3:#84362a;--x2:#28543f"><span>HSK5<small>C1</small></span><p>Đọc hiểu văn bản, trao đổi và trình bày quan điểm về nhiều chủ đề</p><div><b>3.600</b><small>từ tích lũy</small></div><div><b>58</b><small>buổi học</small></div><div><b><i class="t2">7 tháng</i><i class="t3">4,5 tháng</i></b><small>thời gian</small></div></div>
+<div class="lr" style="--x3:#702a21;--x2:#1c4432"><span>HSK6<small>C2</small></span><p>Sử dụng tiếng Trung thành thạo trong nhiều tình huống phức tạp</p><div><b>5.400</b><small>từ tích lũy</small></div><div><b>88</b><small>buổi học</small></div><div><b><i class="t2">10 tháng</i><i class="t3">7 tháng</i></b><small>thời gian</small></div></div>
+<p class="moc"><b>HSK5–6:</b> Nâng cao năng lực học thuật, chuyên môn và sử dụng tiếng Trung trong môi trường quốc tế</p>
+<p class="cao"><b>HSK7–9</b> Bậc cao cấp, khoảng 11.000 từ, chưa xếp vào khung CEFR</p>
+<p class="note">Thời gian dự kiến của từng khóa khi học <span class="t2">2</span><span class="t3">3</span> buổi/tuần, tham gia đầy đủ và tự ôn tập; tiến độ thực tế có thể khác, nhất là từ HSK4. Năng lực đạt được là mục tiêu đào tạo. Từ vựng tích lũy theo HSK 3.0. Đối chiếu CEFR theo thông báo của CTI ngày 4/12/2026.</p></div></section>
 
 <section class="teacher"><div class="wrap">
   <div><h2>Cô Vũ Thị Thanh Xuân</h2><ul style="margin-top:14px"><li>Trình độ HSK6.</li><li>Cựu du học sinh Trung Quốc.</li><li>6 năm kinh nghiệm giảng dạy tiếng Trung.</li></ul></div>
@@ -313,6 +323,8 @@ moKhoa();addEventListener('hashchange',()=>{moKhoa();if(location.hash==='#lo-tri
 
 <script>QC.chan()</script>
 <script>
+/* Lộ trình: đổi giữa 2 và 3 buổi/tuần */
+document.querySelectorAll('.nhip button').forEach((b,_,ds)=>b.onclick=()=>{ds.forEach(x=>x.setAttribute('aria-pressed',x===b));document.getElementById('lo-trinh').classList.toggle('b3',b.dataset.n==='3')});
 /* Ngày khai giảng lấy từ lich.js; hết ngày khai giảng thì khóa nút đăng ký */
 for(const k in KHOA){const l=QC.dot(k);if(!l)continue;document.querySelectorAll(`.pick[href="#${k}"],#${k}`).forEach(e=>{
   const n=e.querySelector('[data-ngay]'),c=e.querySelector('.con'),the=e.classList.contains('pick');
