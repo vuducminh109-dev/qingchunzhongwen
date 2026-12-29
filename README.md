@@ -21,3 +21,4 @@ Trang giới thiệu khoá HSK1 dành cho người mới bắt đầu.
 - `baigiang/` – mục lục bài giảng và 15 bài HSK1; `lop/` – giáo trình trên lớp, luyện viết.
 - `404.html`, `robots.txt`, `sitemap.xml` – trang báo lỗi link và khai báo cho Google.
 - `qingchun/` – chỉ chuyển hướng về trang chủ cho các link cũ.
+- `tach-nghe.py` – sau khi thay một bài trong `baigiang/hsk1-thanh-xuan/`, chạy tệp này để tách file nghe, phông chữ, ảnh ra `tep/`, trang mở nhanh trên điện thoại.
