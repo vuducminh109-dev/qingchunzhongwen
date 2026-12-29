@@ -11,7 +11,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@700&display=swap">
 <link rel="stylesheet" href="../chung.css"><link rel="stylesheet" href="../menu.css">
 <script src="../lich.js"></script><script src="../chung.js"></script>
-<style>.t{padding-top:clamp(36px,5vw,64px);padding-bottom:clamp(20px,3vw,32px)}h1{font-size:clamp(36px,5.4vw,60px);color:var(--g)}.t p b{color:#1f4b82}.t p{font-size:19px;color:var(--mut);margin-top:14px;max-width:34em}.ds{background:#f6f3ea;padding-top:clamp(28px,4vw,48px)}.ds h2{font-size:28px}.ds h2+div{margin-bottom:40px}.rieng a{font-weight:700;color:var(--g)}[hidden]{display:none}</style></head><body>
+<style>.t{padding-top:clamp(36px,5vw,64px);padding-bottom:clamp(20px,3vw,32px)}h1{font-size:clamp(36px,5.4vw,60px);color:var(--g)}.t p b{color:#1f4b82}.t p{font-size:19px;color:var(--mut);margin-top:14px;max-width:34em}.ds{background:#f6f3ea;padding-top:clamp(28px,4vw,48px)}.ds h2{font-size:28px}.ds h2~div{margin-bottom:40px}.rieng a{font-weight:700;color:var(--g)}[hidden]{display:none}</style></head><body>
 <header class="dau"><div class="w"><a class="lg" href="../" aria-label="Tiếng Trung QingChun, về trang chủ"><i></i><i></i></a>
 <script>QC.menu('lich-khai-giang/')</script><a class="btn" href="https://zalo.me/0961753888" target="_blank" rel="noopener">Nhắn Zalo</a></div></header>
 <section class="nen"><div class="w t"><h1>Lịch khai giảng</h1><p>Các lớp HSK1 đến HSK4 và Tiếng Trung Trẻ em. <b>Tất cả các lớp dưới đây học online qua Zoom.</b></p></div></section>
@@ -24,5 +24,5 @@
 <section class="band end"><div class="w"><h2>Chưa biết nên học lớp nào?</h2><p>Nhắn cô vài dòng về trình độ và giờ rảnh của bạn, cô tư vấn lộ trình.</p><div class="bts"><a class="btn" href="https://zalo.me/0961753888" target="_blank" rel="noopener">Nhắn Zalo cho cô</a><a class="btn l" href="https://qrfy.io/M19dIudoCp" target="_blank" rel="noopener">Nhắn qua Facebook</a></div><a class="tel" href="tel:0961753888">0961 753 888</a></div></section>
 <script>QC.chan()</script>
 <script>{const L=QC.lop(),dat=(id,a)=>{const e=document.getElementById(id);e.hidden=!a.length;e.lastElementChild.innerHTML=a.map(QC.hang).join('')};
-dat('mo',L.filter(l=>l.mo).sort((a,b)=>a.con-b.con));dat('cho',L.filter(l=>l.con===null));dat('dong',L.filter(l=>l.khoaLop).sort((a,b)=>b.con-a.con))}</script>
+dat('mo',L.filter(l=>l.mo).sort((a,b)=>a.con-b.con));if(L.some(l=>l.mo))document.querySelector('#mo h2').insertAdjacentHTML('afterend',QC.uuDai());dat('cho',L.filter(l=>l.con===null));dat('dong',L.filter(l=>l.khoaLop).sort((a,b)=>b.con-a.con))}</script>
 </body></html>

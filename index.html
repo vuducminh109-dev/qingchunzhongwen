@@ -43,7 +43,7 @@
 <div class="ph"><img src="co-thanh-xuan-quang-chau.jpg" width="960" height="1491" alt="Cô Thanh Xuân bên tháp Quảng Châu"><div><b>Cô Vũ Thị Thanh Xuân</b><span>HSK6 · 6 năm dạy tiếng Trung</span></div></div>
 </div></section>
 <section class="band"><div class="w"><h2>Bạn đang tìm lớp cho ai?</h2><div class="two">
-<div class="way lam"><span class="zh" aria-hidden="true">学</span><h3>Lớp dành cho người lớn</h3><p>Cho học sinh, sinh viên và người đi làm. Học theo cấp độ HSK, từ phát âm tới giao tiếp hằng ngày.</p><ul><li data-mo="hsk1 hsk2">Lớp đang mở: 20h00 – 21h30, 2 buổi mỗi tuần</li><li>8 – 10 học viên một lớp</li><li>HSK1 cho người mới, HSK2 cho người đã học HSK1</li></ul><a class="btn" href="khoa-hoc/#hsk1">Xem lớp HSK</a></div>
+<div class="way lam"><span class="zh" aria-hidden="true">学</span><h3>Lớp dành cho người lớn</h3><p>Cho học sinh, sinh viên và người đi làm. Học theo cấp độ HSK, từ phát âm tới giao tiếp hằng ngày.</p><ul><li data-mo="hsk1 hsk2">Lớp đang mở: 20h00 – 21h30, 2 buổi mỗi tuần</li><li>8 – 12 học viên một lớp</li><li>HSK1 cho người mới, HSK2 cho người đã học HSK1</li></ul><a class="btn" href="khoa-hoc/#hsk1">Xem lớp HSK</a></div>
 <div class="way be"><span class="zh" aria-hidden="true">童</span><h3>Lớp cho bé 7 – 12 tuổi</h3><p>Giáo trình YCT, học qua trò chơi tương tác.</p><ul><li data-mo="tre-em">Lớp đang mở: tối thứ 6, 20h00 – 21h00</li><li>4 – 6 bé một lớp</li><li>Cô Thanh Xuân trực tiếp dạy</li></ul><a class="btn" href="khoa-hoc/#tre-em">Xem lớp Trẻ em</a></div>
 </div><div class="mot"><div><h3>Học 1:1 với cô Thanh Xuân</h3><p>Cô nhận dạy tiếng Trung và ôn thi HSK 1:1.</p></div><a class="btn" href="khoa-hoc/#hoc-1-1">Xem học 1:1</a></div></div></section>
 <section class="band lich" id="lich"><div class="w"><h2>Lịch khai giảng</h2><div id="rows"></div><p class="tat"><a class="btn l" href="lich-khai-giang/">Xem tất cả lịch lớp</a></p></div></section>
@@ -57,6 +57,6 @@
 const U='',mo=QC.lop().filter(l=>l.mo).sort((a,b)=>a.con-b.con);
 document.querySelectorAll('[data-mo]').forEach(e=>{e.hidden=!mo.some(l=>e.dataset.mo.split(' ').includes(l.khoa))});
 /* chỉ hiện lớp còn nhận học viên; lớp qua ngày khai giảng tự rời khỏi trang chủ */
-document.getElementById('rows').innerHTML=mo.length?mo.map(QC.hang).join(''):'<p class="het0">Lịch lớp mới đang được cập nhật. Nhắn Zalo để cô báo bạn khi mở lớp.</p>';
+document.getElementById('rows').innerHTML=mo.length?QC.uuDai()+mo.map(QC.hang).join(''):'<p class="het0">Lịch lớp mới đang được cập nhật. Nhắn Zalo để cô báo bạn khi mở lớp.</p>';
 document.getElementById('tools').innerHTML=[['课','Bài giảng HSK 1','15 bài, có file nghe','baigiang/','#1f7a5c'],['词','Từ vựng','Flashcard HSK 1–6','hoc/#vocab','#c9531b'],['写','Luyện viết','263 chữ, xem từng nét','lop/#viet','#2f6bb3'],['音','Phát âm','Thanh điệu, thanh mẫu','hoc/#pronounce','#2f6bb3'],['考','Thi thử','12 câu trong 10 phút','hoc/#exam','#1f7a5c'],['戏','Trò chơi','Bắn đèn lồng, cứu panda','hoc/#game','#c9531b']].map(([z,n,d,h,c])=>`<a href="${U}${h}"><span class="zh" style="--c:${c}">${z}</span><span><b>${n}</b><small>${d}</small></span></a>`).join('');
 }</script></body></html>

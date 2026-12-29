@@ -17,5 +17,7 @@ const dot=k=>{const a=lop().filter(l=>l.khoa===k);return a.filter(l=>l.mo).sort(
 const hang=l=>`<div class="row${l.khoaLop?' dong':''}"><div class="day"><span>${l.thu||'Lịch'}</span><b>${l.ngan||'Sắp có'}</b></div><h3>${l.ten}<small>${l.ai}</small><span class="onl">${l.hinhThuc}</span></h3><div>${l.gio?l.gio+'<br>':''}${l.buoi} buổi · <span class="con">${l.chu}</span></div>${l.khoaLop?'<span class="het">Đã khóa đăng ký</span>':`<a href="${goc}khoa-hoc/#${l.khoa}">${l.con===null?'Xem khóa học':'Xem và đăng ký'}</a>`}</div>`;
 /* Địa chỉ và số điện thoại toàn web: sửa ở đây. MAP là link vị trí của lớp; ô bản đồ ở trang chủ dùng cùng tọa độ. */
 const DC='Số 047, Đường Tiếp giáp CATP, TDP Văn Phú 1, Phường Kiến Hưng, Hà Nội',MAP='https://www.google.com/maps/place/47+Ti%E1%BA%BFp+Gi%C3%A1p+Catp,+Khu+%C4%91%C3%B4+th%E1%BB%8B+V%C4%83n+Ph%C3%BA,+Ki%E1%BA%BFn+H%C6%B0ng,+H%C3%A0+N%E1%BB%99i,+Vietnam/@20.9622079,105.7675164,17z/data=!3m1!4b1!4m6!3m5!1s0x313452da0625fa9d:0x2cfaf20709f95735!8m2!3d20.9622079!4d105.7700967!16s%2Fg%2F11vqmwtd19';
+/* Dòng ưu đãi trên lịch khai giảng; hết ưu đãi thì để '' và sửa giá ở khoa-hoc/ */
+const UD='Ưu đãi 10% nhân dịp Năm mới',uuDai=()=>UD?`<p class="ud">${UD}</p>`:'';
 const chan=()=>document.currentScript.insertAdjacentHTML('afterend',`<footer class="chan"><div><div><b>Tiếng Trung QingChun 青春中文</b><p>Lớp tiếng Trung cho người lớn và trẻ em</p></div><div><b>Điện thoại, Zalo</b><a class="so" href="tel:0961753888">0961 753 888</a></div><div><b>Địa chỉ</b><p>${DC}</p><a href="${MAP}" target="_blank" rel="noopener">Xem trên Google Maps</a></div></div></footer>`);
-return{menu,chan,lop,dot,hang,goc,ZALO}})();
+return{menu,uuDai,chan,lop,dot,hang,goc,ZALO}})();

@@ -14,6 +14,7 @@ header.dau .btn{min-height:44px;padding:6px 20px;font-size:16px;white-space:nowr
 .nen{background-image:linear-gradient(#e3efea 1px,transparent 1px),linear-gradient(90deg,#e3efea 1px,transparent 1px);background-size:56px 56px;background-position:-1px -1px}
 .row{display:grid;grid-template-columns:150px 1.2fr 1.3fr 150px;gap:8px 28px;align-items:center;background:#fff;border-radius:20px;padding:18px 26px 18px 18px;margin-top:14px;box-shadow:0 1px 0 var(--line)}
 .day{background:var(--r);color:#fff;border-radius:14px;text-align:center;padding:12px 6px;line-height:1.15}.day b{display:block;font-size:30px;font-weight:800;letter-spacing:-.02em;white-space:nowrap}.day span{font-size:14px;font-weight:600}
+.ud{display:table;margin-top:14px;padding:6px 18px;border-radius:99px;background:var(--r);color:#fff;font-weight:700}
 .onl{display:table;margin-top:8px;padding:3px 12px;border-radius:99px;background:#e2edf9;color:#1f4b82;font-size:15px;font-weight:700;letter-spacing:0;line-height:1.5}.dong .onl{background:#e4e6e3;color:#5d6764}
 .cho .con{color:var(--g)!important}.cho .day{background:var(--gs);color:var(--g)}.cho .day b{font-size:22px;padding:4px 0}
 .row h3 small{display:block;font-size:16px;font-weight:400;color:var(--mut);letter-spacing:0;margin-top:4px;line-height:1.4}.row a{font-weight:700;color:var(--g);text-underline-offset:4px;padding:10px 0;white-space:nowrap}.row .con{color:var(--r);font-weight:700}
